@@ -1,4 +1,5 @@
 # Welcome to the Apex wiki!
+![image](https://i.imgur.com/xb4h4XF.png)
 
 ## Table of Contents
 
@@ -21,18 +22,99 @@ You can find all the features in ``Local -> Script Features -> Apex``
 
 ## Features
 - Identify Theft
-  - set creation date
-  - set character as transferred
+  - Set creation date
+  - Set character as transferred
   - Delete character slot 1 & 2
 - Unlocks
-  - 
-  - 
-  - 
-  - 
--
--
--
--
+  - Achievement Manager
+    - Every achievement
+    - All achievements individually listed
+  - Weapons
+    - Knife and Bat skins
+    - Snow Cannon
+    - Christmas 2023 Liveries
+  - Vehicles
+    - Candy Red color
+    - Arena Wars vehicles
+    - Some Liveries
+    - Chop Shop cars
+    - Shotaro
+    - Armored Paragon R
+  - Clothing
+    - Cunning Stunts Figures
+    - Doomsday Heist Bodysuits
+    - Diamond Casino Heist Bodysuits
+    - Los Santos Tuners Clothing
+    - Criminal Enterprises Clothing
+    - Festive Surprise 2014 Clothing
+    - Independence Day Special Clothing
+    - Lowriders Clothing
+    - Criminal Enterprises Additional Clothing
+    - Independence Day Special Additional Clothing
+    - Independence Day Special Additional Clothing 2
+    - Cayo Perico Heist Clothing
+    - Chop Shop Clothing
+    - Unlock Party Clothing
+  - Awards
+    - Chop Shop Awards
+  - Every packed stat
+  - Basic Unlock All
+  - Unlock Fast run and reload
+  - Most Awards
+  - Alien tattoo (female and male)
+- Tax Fraud
+  - Nightclub Loop
+- Events
+  - Christmas truck event
+  - Yeti event
+- Heist Manager
+  - Cooldowns
+    - Remove Dax Cooldown
+    - Remove Salvage Yard Cooldown
+    - Remove Chicken Farm Raid Cooldown
+  - Legacy Heists
+    - Skip current heist setup
+    - Reset setups
+  - The Doomsday Heist   
+    - Auto Setup: Act 1 - The Data Breaches
+    - Auto Setup: Act 2 - The Bogdan Problem
+    - Auto Setup: Act 3 - Doomsday Scenario
+  - The Casino Heist
+    - Auto Setup: Silent & Sneaky + Diamonds
+    - Auto Setup: The Big Con + Diamonds
+    - Auto Setup: Aggressive + Diamonds
+  - The Cayo Perico Heist
+    - Auto Setup: Panther + Hard Mode [Solo]
+    - Remove all CCTV Camera's
+    - Reset Heist
+- Useful Features
+  - Remove Transaction Error
+  - Delete current vehicle
+  - Refill Inventory
+  - Spawn ped for weapon challenges
+  - Set Lowrider cutscenes as seen
+  - Enable Vincent missions
+- Collectables
+  - Media sticks
+    - CircoLoco Records 
+    - Kenny's Backyard Boogie
+    - NEZ
+  - Trophy Rewards
+    - Claw Crane - Arcade
+    - Love Meter - Arcade
+- Teleportation
+  - Serial Killer clues
+  - Yeti Hunt clues
+- Miscellaneous
+  - Tunables
+    - Snow
+  - Xenophobia (region kick)
+  - Set clear plate
+  - Set favorite bike
+  - Set kills
+  - Set deaths
+  - Set K/D
+  - Vanity Plates
 
 ## Information
 [Discord Server](https://discord.gg/jWJMPNbWD8) \
@@ -41,6 +123,3 @@ I am not responsible for any suspensions / bans to your account.
 ## Contributing
 Do you want to have your feature and or suggestion added? \
 Feel free to [open a pull-request](https://github.com/Unknxwn007/Apex/pulls), if the feature is asked for enough or I find it interesting, I'll accept it. 
-
-***
-> 
