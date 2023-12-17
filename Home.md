@@ -24,7 +24,7 @@ You can find all the features in ``Local -> Script Features -> Apex``
 - Identify Theft
   - Set creation date
   - Set character as transferred
-  - Delete character slot 1 & 2
+  - Set character name (no profanity filter)
 - Unlocks
   - Achievement Manager
     - Every achievement
@@ -33,6 +33,7 @@ You can find all the features in ``Local -> Script Features -> Apex``
     - Knife and Bat skins
     - Snow Cannon
     - Christmas 2023 Liveries
+    - Stone Hatchet
   - Vehicles
     - Candy Red color
     - Arena Wars vehicles
@@ -56,7 +57,9 @@ You can find all the features in ``Local -> Script Features -> Apex``
     - Chop Shop Clothing
     - Unlock Party Clothing
   - Awards
-    - Chop Shop Awards
+    - Chop Shop Awards 
+  - Returning Player Bonus
+  - All contacts
   - Every packed stat
   - Basic Unlock All
   - Unlock Fast run and reload
@@ -87,30 +90,42 @@ You can find all the features in ``Local -> Script Features -> Apex``
     - Auto Setup: Panther + Hard Mode [Solo]
     - Remove all CCTV Camera's
     - Reset Heist
+  - Salvage Yard Robberies
+    - Enable unreleased missions
+    - Skip to finale
+    - Keep vehicle after robbery
+- Mission Manager
+  - Enable Vincent contact missions
+  - Skip Yacht missions
+  - Skp Benny missions
+  - Trigger Alien Egg resupply mission
 - Useful Features
   - Remove Transaction Error
+  - Reset vehicle sell timer
   - Delete current vehicle
   - Refill Inventory
   - Spawn ped for weapon challenges
   - Set Lowrider cutscenes as seen
-  - Enable Vincent missions
 - Collectables
   - Media sticks
     - CircoLoco Records 
     - Kenny's Backyard Boogie
     - NEZ
   - Trophy Rewards
-    - Claw Crane - Arcade
-    - Love Meter - Arcade
+    - All Arcade Trophies
 - Teleportation
   - Serial Killer clues
   - Yeti Hunt clues
+- Custom Executions
+  - Custom Integer Stat
+  - Custom Boolean Stat
 - Miscellaneous
   - Tunables
     - Snow
   - Xenophobia (region kick)
   - Set clear plate
   - Set favorite bike
+  - 100% Complete flightschool
   - Set kills
   - Set deaths
   - Set K/D
