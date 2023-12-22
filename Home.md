@@ -138,10 +138,20 @@ You can find all the features in ``Local -> Script Features -> Apex``
   - Set K/D
   - Vanity Plates
 
-## Information
-[Discord Server](https://discord.gg/jWJMPNbWD8) \
-I am not responsible for any suspensions / bans to your account. 
+### Information
+I am not responsible for any suspensions / bans to your account. \
+[Discord Server](https://discord.gg/jWJMPNbWD8) 
+ | 
+[Documentation](https://github.com/Unknxwn007/Apex/wiki) 
+ | 
+[Changelog](https://github.com/Unknxwn007/Apex/blob/main/changelog.md)
 
 ## Contributing
-Do you want to have your feature and or suggestion added? \
-Feel free to [open a pull-request](https://github.com/Unknxwn007/Apex/pulls), if the feature is asked for enough or I find it interesting, I'll accept it. 
+Looking to contribute? You can [fork the repo](https://github.com/Unknxwn007/Apex/fork) and [open a pull-request](https://github.com/Unknxwn007/Apex/pulls) 😀 \
+Note: if your request is stupid it'll be ignored.
+
+### Contributors
+[Loled](https://github.com/Loled69) | [Toph](https://github.com/Toph2T1) | [BigSmoke](https://github.com/BigSmoke2T1) 
+
+#### People who have provided help directly
+femboy.lua | holyjoey 
