@@ -21,10 +21,6 @@ Once installed head over to ``Local -> Scripts -> Apex.lua``, trust Stats, Globa
 You can find all the features in ``Local -> Script Features -> Apex``
 
 ## Features
-- Identify Theft
-  - Set creation date
-  - Set character as transferred
-  - Set character name (no profanity filter)
 - Unlocks
   - Achievement Manager
     - Every achievement
@@ -65,8 +61,6 @@ You can find all the features in ``Local -> Script Features -> Apex``
   - Unlock Fast run and reload
   - Most Awards
   - Alien tattoo (female and male)
-- Tax Fraud
-  - Nightclub Loop
 - Events
   - Christmas truck event
   - Yeti event
@@ -75,7 +69,14 @@ You can find all the features in ``Local -> Script Features -> Apex``
     - Remove Dax Cooldown
     - Remove Salvage Yard Cooldown
     - Remove Chicken Farm Raid Cooldown
-  - Legacy Heists
+- Instant Finisher
+    - Cayo / Agency / Tuners
+    - Casino Aggressive
+    - Doomsday Heist
+    - Legacy Heist
+- Legacy Heists
+    - 15 million payouts
+        - every heist hard/normal
     - Skip current heist setup
     - Reset setups
   - The Doomsday Heist   
@@ -83,12 +84,16 @@ You can find all the features in ``Local -> Script Features -> Apex``
     - Auto Setup: Act 2 - The Bogdan Problem
     - Auto Setup: Act 3 - Doomsday Scenario
   - The Casino Heist
+    - Payout Editor
+         - player 1-4
     - Auto Setup: Silent & Sneaky + Diamonds
     - Auto Setup: The Big Con + Diamonds
     - Auto Setup: Aggressive + Diamonds
   - The Cayo Perico Heist
-    - Auto Setup: Panther + Hard Mode [Solo]
+    - Auto Setup: Panther + Hard Mode
+    - Set everyone's cut to 151%
     - Remove all CCTV Camera's
+    - Skip fingerprint 
     - Reset Heist
   - Salvage Yard Robberies
     - Enable unreleased missions
@@ -99,6 +104,8 @@ You can find all the features in ``Local -> Script Features -> Apex``
   - Skip Yacht missions
   - Skp Benny missions
   - Trigger Alien Egg resupply mission
+- Stats Manager
+  - every stat categorized from the pause menu stats section (not fully done as of DEC 22 2023)
 - Useful Features
   - Remove Transaction Error
   - Reset vehicle sell timer
